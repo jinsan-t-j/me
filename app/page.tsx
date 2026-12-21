@@ -62,7 +62,7 @@ export default function Page() {
               Hi, I&apos;m Jinsan T J
             </h1>
             <p className="text-sm font-medium text-neutral-500 dark:text-neutral-400">
-              Software Engineer
+              {DATA.jobTitle}
             </p>
           </div>
 
@@ -71,10 +71,10 @@ export default function Page() {
               I love to build internet things. I enjoy building products that help people solve their problems. This is my personal website where I share my thoughts, projects, and about my pasts.
             </p>
             <p>
-              I&apos;ve built <Link href="/projects" className="text-neutral-900 dark:text-white underline underline-offset-4 decoration-neutral-300 dark:decoration-neutral-700 hover:decoration-neutral-900 dark:hover:decoration-white font-medium">QueueBuzz</Link> and engineered systems at <Link href="https://buymeacoffee.com" target="_blank" className="text-neutral-900 dark:text-white underline underline-offset-4 decoration-neutral-300 dark:decoration-neutral-700 hover:decoration-neutral-900 dark:hover:decoration-white font-medium">Buy Me a Coffee</Link>.
+              On my own, I&apos;ve built <Link href="/projects" className="text-neutral-900 dark:text-white underline underline-offset-4 decoration-neutral-300 dark:decoration-neutral-700 hover:decoration-neutral-900 dark:hover:decoration-white font-medium">Helmior, Hey Decide, fullpt and cloakfeed</Link>. I also engineered systems at <Link href="https://buymeacoffee.com" target="_blank" className="text-neutral-900 dark:text-white underline underline-offset-4 decoration-neutral-300 dark:decoration-neutral-700 hover:decoration-neutral-900 dark:hover:decoration-white font-medium">Buy Me a Coffee</Link>.
             </p>
             <p>
-              Now, I am building <span className="text-neutral-900 dark:text-white font-medium">sweatside</span>.
+              Now, I am the co-founder and CTO of <span className="text-neutral-900 dark:text-white font-medium">boloma</span>.
             </p>
           </div>
         </div>

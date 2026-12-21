@@ -1,8 +1,8 @@
 export const DATA = {
     name: "Jinsan T J",
-    summary: "Senior Software Engineer. I build internet things.",
+    summary: "Co-founder & CTO at Boloma. I build internet things.",
     url: "https://jinsant.com",
-    jobTitle: "Senior Software Engineer",
+    jobTitle: "Co-founder & CTO at Boloma",
     location: "India",
     avatarUrl: "/me.png",
     sameAs: [
@@ -84,30 +84,48 @@ export const DATA = {
     ],
     projects: [
         {
-            title: "QueueBuzz",
-            href: "https://queuebuzz.com",
-            active: true,   
-            description: "A modern, high-performance virtual queue management platform. Built to eliminate physical waiting lines by enabling hosts to create proximity-locked queues, and customers to join them with real-time SSE updates, Firebase notifications, and automatic presence verification.",
+            title: "Helmior",
+            href: "https://helmior.com",
+            active: true,
+            description: "An AI companion that lives in your team's Slack, Microsoft Teams or Google Chat. It acts as a second brain for the work your team talks about: who owns each job, candidate and client, where things stand and what's due. It keeps everyone aligned and asks when it isn't sure.",
             technologies: [
                 "Go",
                 "Fiber v3",
-                "MongoDB",
-                "Redis",
-                "Vue 3",
-                "Pinia",
-                "Tailwind CSS",
-                "SSE",
-                "Firebase FCM",
-                "Docker"
+                "PostgreSQL",
+                "Valkey",
+                "React",
+                "Flutter",
+                "Anthropic",
+                "OpenAI",
+                "Cloudflare Workers",
+                "Terraform",
+                "Oracle Cloud"
             ],
             links: [
                 {
-                    type: "Backend (Go)",
-                    href: "https://go.dev",
-                },
+                    type: "Website",
+                    href: "https://helmior.com",
+                }
+            ],
+        },
+        {
+            title: "Hey Decide",
+            href: "https://heydecide.com",
+            active: true,
+            description: "Capture everything, see one next task. A mobile app where you dump tasks by text or voice, and AI breaks the note into tasks and picks the single thing to do next. Task text is masked before it reaches the server.",
+            technologies: [
+                "Flutter",
+                "Drift",
+                "Hono",
+                "Cloudflare Workers",
+                "Cloudflare D1",
+                "Next.js",
+                "RevenueCat"
+            ],
+            links: [
                 {
-                    type: "Frontend (Vue.js)",
-                    href: "https://vuejs.org",
+                    type: "Website",
+                    href: "https://heydecide.com",
                 }
             ],
         },

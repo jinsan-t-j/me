@@ -15,7 +15,7 @@ export async function GET() {
     ``,
     `> ${DATA.summary}`,
     ``,
-    `${DATA.name} is a ${DATA.jobTitle} based in ${DATA.location}. Personal website: ${baseUrl}`,
+    `${DATA.name} is ${DATA.jobTitle}, based in ${DATA.location}. Personal website: ${baseUrl}`,
     ``,
     `## About`,
     `- [Home](${baseUrl}): Personal website and introduction`,
